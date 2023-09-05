@@ -3,7 +3,7 @@
 
 
 
-# Casos de Uso
+# Especificação de Casos de Uso
 
 
 |   |  UC-01 – Visualizar lista de solicitações |
@@ -40,3 +40,29 @@
 | FLuxo principal| 1-Usuário insere suas credenciais de login; 2 - Sistema valida login; 3 - Sistema redireciona usuário para a página principal; 4- Sistema envia nova senha para usuário por meio de email.|
 | Fluxo Alternativo  | Não há ponto de inclusão  |
 | Fluxo de Exceção  | 1 - Usuário tentar fazer login com credenciais erradas; 2- Sistema identifica o erro e informa o usuário  |
+
+
+<br>
+
+|   |  UC-04 – Solicitar Serviço |
+| ------------- | ------------- |
+| Função  | Solicitar um serviço   |
+| Atores  | Cliente |
+| Pré-Condições| Cliente estar visualizando a lista de serviços  |
+| Pós-Condições  |  Adição da solicitação à lista de serviços  |
+| FLuxo principal| 1 - Usuário seleciona um serviço; 2 - Sistema exibe o serviço detalhado; 3 - Usuário prossegue com a contratação do serviço; 4 - Sistema disponibiliza formulário de dados do pagamento; 5 - Usuário prossegue com a inserção dos dados; 6 - Sistema valida pagamento|
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | O serviço estar indisponível para data desejada pelo cliente  |
+
+
+<br>
+
+|   |  UC-05 – Avaliar Serviço |
+| ------------- | ------------- |
+| Função  | Avaliar um serviço   |
+| Atores  | Cliente |
+| Pré-Condições| Cliente ter solicitado um serviço  |
+| Pós-Condições  |  Efetuar pagamento  |
+| FLuxo principal| 1 - Usuário entra na aba de serviços contratados; 2 – Usuário seleciona o serviço; 3 - Sistema exibe o serviço detalhado; 4 – Usuário clica em um botão de avaliação; 5 - Usuário realiza a avaliação; 6 - Usuário submete a avaliação|
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | UC-09 Realizar Denúncia  |
