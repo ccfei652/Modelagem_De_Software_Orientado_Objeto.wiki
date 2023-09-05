@@ -79,3 +79,41 @@
 | FLuxo principal| 1 - Usuário entra na aba de serviços contratados; 2 – Usuário seleciona o serviço; 3 - Sistema exibe o serviço detalhado; 4 – Usuário clica em um botão pagamento; 5 - Usuário escolhe a forma de pagamento; 6 - Usuário efetua o pagamento|
 | Fluxo Alternativo  | Não há ponto de inclusão  |
 | Fluxo de Exceção  | Erro a efetuar o pagamento  |
+
+
+<br>
+
+|   |  UC-07 – Visualizar lista de serviços |
+| ------------- | ------------- |
+| Função  | Usuário ter acesso a lista de serviços   |
+| Atores  | Cliente |
+| Pré-Condições| Cliente estar logado  |
+| Pós-Condições  |  UC-04 |
+| FLuxo principal| 1 - Usuário entra na aba de lista de serviços; 2 – Usuário tem acesso a serviços executados e disponíveis |
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | Não possui  |
+
+
+<br>
+
+|   |  UC-08 – Realiza Cadastro |
+| ------------- | ------------- |
+| Função  | Usuário realizar um cadastro   |
+| Atores  | Cliente ou Prestador |
+| Pré-Condições| Não possui |
+| Pós-Condições  |  UC-03 |
+| FLuxo principal| 1 – Usuário ou Prestador acessa a opção de cadastro; 2– Usuário/Prestador preenchem seus dados; 3 – Usuário/Prestador clicam no botão de conclusão de cadastro; 4- Usuário/Prestador são redirecionados para tela de login|
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | Não possui  |
+
+<br>
+
+|   |  UC-09 – Realizar Denúncia |
+| ------------- | ------------- |
+| Função  | Realiza denúncia de um serviço executado   |
+| Atores  | Cliente e Suporte |
+| Pré-Condições| Ter contratado um serviço |
+| Pós-Condições  |  Cliente ser reembolsado |
+| FLuxo principal| 1 - UC-07; 2– Usuário selecionado o serviço executado no qual o mesmo quer realizar uma denúncia; 3– Usuário clica o botão de denúncia; 4– Usuário preenche um formulário de denúncia e anexa um boletim de ocorrência; 5– Usuário envia o formulário; 6– Formulário é enviado a equipe de suporte para análise|
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | Não possui  |
