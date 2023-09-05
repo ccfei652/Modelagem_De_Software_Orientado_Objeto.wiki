@@ -1,4 +1,3 @@
-# Requisitos do Software 
 Nesta seção serão detalhados os requisitos funcionais e não funcionais.
 
 # Requisitos Funcionais
