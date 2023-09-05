@@ -66,3 +66,16 @@
 | FLuxo principal| 1 - Usuário entra na aba de serviços contratados; 2 – Usuário seleciona o serviço; 3 - Sistema exibe o serviço detalhado; 4 – Usuário clica em um botão de avaliação; 5 - Usuário realiza a avaliação; 6 - Usuário submete a avaliação|
 | Fluxo Alternativo  | Não há ponto de inclusão  |
 | Fluxo de Exceção  | UC-09 Realizar Denúncia  |
+
+
+<br>
+
+|   |  UC-06 – Realizar Pagamento |
+| ------------- | ------------- |
+| Função  | Realizar pagamento de um serviço   |
+| Atores  | Cliente |
+| Pré-Condições| Serviço finalizado e avaliado  |
+| Pós-Condições  |  Não possui  |
+| FLuxo principal| 1 - Usuário entra na aba de serviços contratados; 2 – Usuário seleciona o serviço; 3 - Sistema exibe o serviço detalhado; 4 – Usuário clica em um botão pagamento; 5 - Usuário escolhe a forma de pagamento; 6 - Usuário efetua o pagamento|
+| Fluxo Alternativo  | Não há ponto de inclusão  |
+| Fluxo de Exceção  | Erro a efetuar o pagamento  |
