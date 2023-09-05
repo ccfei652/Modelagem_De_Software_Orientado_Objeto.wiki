@@ -5,6 +5,6 @@ Facilitar a contratação de serviços de limpezas residenciais, desde prestador
 
 
 # Os Integrantes 
-Luiz Henrique Neves
+Luiz Henrique Neves <br>
 Victor Martins Gnidarxic - R.A. 22121088-3 <br>
-Henry Araujo
+Henry Araujo <br>
