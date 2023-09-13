@@ -1,7 +1,7 @@
 # Fluxo completo do diagrama de classes
 
-[serviços de TI.pdf](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/files/12581458/servicos.de.TI.pdf)
-![serviços de TI](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/6ad7cde1-0302-438b-a2b9-7010456938a8)
+[serviços de TI.pdf](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/files/12602545/servicos.de.TI.pdf)
+![serviços de TI](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/4ee60c41-79a6-4d67-929d-cffc90d71b1b)
 
 # Especificações de cada classe:
 ![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/8e36da68-c9e9-4303-87c4-efb21aaa14ea)
