@@ -27,4 +27,3 @@
 
 
 
-![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/ab64caa1-8583-49ea-8445-ec4e22ce4c2c)
