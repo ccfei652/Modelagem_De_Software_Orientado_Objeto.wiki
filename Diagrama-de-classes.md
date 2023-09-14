@@ -15,6 +15,10 @@
 ![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/897239df-474e-4d74-a095-9a5c4b52feca)
 ![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/8f9c731d-a824-4bd5-9e63-2b65e90a003f)
 
+![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/c780adef-414a-4efb-86b6-715077f1cd9f)
+![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/9bce93b3-6b0a-493b-91ed-32aff7bbbe8a)
+
+
 ![Captura de tela 2023-09-11 224012](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/eb7a09c0-452a-4a02-8fe9-279fa300713f)
 
 
