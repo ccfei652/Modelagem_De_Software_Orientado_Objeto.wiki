@@ -19,7 +19,7 @@
 
 <br>
 
-|   |  UC-02 – Criar anúncio |
+|   |  UC-02 – Criar Serviço |
 | ------------- | ------------- |
 | Função  | Criação de anúncio de serviços  |
 | Atores  | Prestador  |
