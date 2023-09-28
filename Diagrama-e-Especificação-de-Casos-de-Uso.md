@@ -6,12 +6,12 @@
 # Especificação de Casos de Uso
 
 
-|   |  UC-01 – Visualizar lista de solicitações |
+|   |  UC-01 – Visualizar lista de pedidos|
 | ------------- | ------------- |
-| Função  | Exibir lista de solicitações para prestador  |
+| Função  | Exibir lista de pedidos para prestador  |
 | Atores  | Prestador  |
 | Pré-Condições| Receber serviços solicitados pelo cliente.  |
-| Pós-Condições  |  Exibição da lista para o prestador  |
+| Pós-Condições  |  Exibição da lista de pedidos para o prestador  |
 | FLuxo principal| No momento em que o cliente solicita um serviço de acordo com a UC-04, essa solicitação é adicionada a uma lista disponível para visualização apenas dos usuários cadastros como “prestador”. |
 | Fluxo Alternativo  | Não há ponto de inclusão  |
 | Fluxo de Exceção  |  Não há ponto de extensão   |
