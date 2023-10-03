@@ -70,20 +70,8 @@
 
 <br>
 
-|   |  UC-06 – Realizar Pagamento |
-| ------------- | ------------- |
-| Função  | Realizar pagamento de um serviço   |
-| Atores  | Cliente |
-| Pré-Condições| Serviço finalizado e avaliado  |
-| Pós-Condições  |  Não possui  |
-| FLuxo principal| 1 - Usuário entra na aba de serviços contratados; 2 – Usuário seleciona o serviço; 3 - Sistema exibe o serviço detalhado; 4 – Usuário clica em um botão pagamento; 5 - Usuário escolhe a forma de pagamento; 6 - Usuário efetua o pagamento|
-| Fluxo Alternativo  | Não há ponto de inclusão  |
-| Fluxo de Exceção  | Erro a efetuar o pagamento  |
 
-
-<br>
-
-|   |  UC-07 – Visualizar lista de serviços |
+|   |  UC-06 – Visualizar lista de serviços |
 | ------------- | ------------- |
 | Função  | Usuário ter acesso a lista de serviços   |
 | Atores  | Cliente |
@@ -96,7 +84,7 @@
 
 <br>
 
-|   |  UC-08 – Realiza Cadastro |
+|   |  UC-07 – Realiza Cadastro |
 | ------------- | ------------- |
 | Função  | Usuário realizar um cadastro   |
 | Atores  | Cliente ou Prestador |
@@ -108,7 +96,7 @@
 
 <br>
 
-|   |  UC-09 – Realizar Denúncia |
+|   |  UC-08 – Realizar Denúncia |
 | ------------- | ------------- |
 | Função  | Realiza denúncia de um serviço executado   |
 | Atores  | Cliente e Suporte |
