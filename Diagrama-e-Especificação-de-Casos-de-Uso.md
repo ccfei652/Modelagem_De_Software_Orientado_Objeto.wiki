@@ -1,5 +1,5 @@
 # Diagrama de Casos de Uso
-![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/0fb29a3b-922f-4d66-abb0-c574a3fa07d9)
+![image](https://github.com/ccfei652/Modelagem_De_Software_Orientado_Objeto/assets/143043797/5a7d27d5-212c-4ee1-87fa-24446004a1dc)
 
 
 
