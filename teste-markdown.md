@@ -97,3 +97,17 @@
 | **Fluxo Alternativo**            | **5.a Dados inválidos foram fornecidos**<br>5.a.1 O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos;<br>5.a.2 Retorna para o passo 3.<br>**5.b Dados obrigatórios não foram fornecidos**<br>5.b.1 O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos;<br>5.b.2 Retorna para o passo 3. |
 | **Pós-condições**                |                                                                                                     |
 | **Requisitos não-funcionais relacionados** | E1-1. Usabilidade<br>E1-2. Confiabilidade                                                      |
+
+
+| **Caso de Uso**                  | **E8 - Buscar Entidade**                                                                           |
+|-----------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Descrição**                    | Pesquisa por entidades cadastradas no sistema                                                     |
+| **Ator(es)**                     | Primário: Secretário                                                                                |
+| **Prioridade**                   | Alta                                                                                               |
+| **Risco**                        | Baixo                                                                                              |
+| **Pre-condições / Suposições**   | 1. Já existem entidades cadastradas no sistema;<br>2. O secretário já sabe qual entidade vai buscar e algumas dados sobre ela;<br>3. O secretário está com o sistema iniciado na tela principal. |
+| **Trigger**                      | O Secretário necessita dos dados de uma entidade; Atualização de entidade.                        |
+| **Fluxo de Eventos**             | 1. O Secretário seleciona a opção “Pesquisar Entidades” no sistema;<br>2. O Sistema exibe a tela de busca de entidades;<br>3. O Secretário fornece ao sistema os dados que ele já sabe sobre a entidade;<br>4. O Secretário seleciona a opção “Buscar”;<br>5. De acordo com os dados fornecidos pelo Secretário, o sistema retorna uma lista de possíveis entidades que o Secretário estava procurando. |
+| **Fluxo Alternativo**            | **4.a O Sistema não encontrou nenhuma Entidade com os dados informados**<br>4.a.1 O Sistema informa que nenhuma Entidade foi encontrada com os dados fornecidos;<br>4.a.2 Retorna para o passo 2. |
+| **Pós-condições**                |                                                                                                     |
+| **Requisitos não-funcionais relacionados** | E1-1. Performance                                                                             |
